@@ -1,1 +1,1 @@
-# Practica-lexam
+# Practical-exam
